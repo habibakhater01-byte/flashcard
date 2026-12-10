@@ -9,7 +9,8 @@
     "dev": "npm run build:client && node --watch src/index.ts",
     "start": "npm run build:client && node src/index.ts",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.client.json --noEmit",
-    "db:push": "node --env-file=.env node_modules/drizzle-kit/bin.cjs push"
+    "db:push": "node --env-file=.env node_modules/drizzle-kit/bin.cjs push",
+    "test": "vitest run"
   },
   "keywords": [
     "flashcards",
@@ -37,8 +38,11 @@
     "@types/multer": "^2.3.0",
     "@types/node": "^24.19.4",
     "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
     "drizzle-kit": "^0.31.11",
-    "typescript": "^5.9.3"
+    "supertest": "^7.3.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
   },
   "allowScripts": {
     "bcrypt@6.0.0": true,
